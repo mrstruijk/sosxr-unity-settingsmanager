@@ -14,12 +14,12 @@
     {
       "displayName": "Samples",
       "description": "Contains samples of this package",
-      "path": "Samples/Samples"
+      "path": "Samples~/Samples"
     },
     {
       "displayName": "XR (Meta Quest)",
       "description": "The same settings panel in XR: an XR Origin with ray interactors on both controllers, and the panel recentring on the left menu button. Needs the Samples sample, XR Interaction Toolkit 3 and an XR plug-in (OpenXR with the Meta Quest feature).",
-      "path": "Samples/XR"
+      "path": "Samples~/XR"
     }
   ],
   "author": {
