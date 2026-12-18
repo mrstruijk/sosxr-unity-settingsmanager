@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9f22d00f0ad340ccb8f68ddcd2a2884, type: 3}
+  m_Name: QualityLevel
+  m_EditorClassIdentifier: SOSXR.SettingsManager::SOSXR.SettingsManager.QualityLevelSetting
+  m_key: qualityLevel
+  m_displayName: Quality
+  m_description: 
+  m_defaultValue: 0
+  m_options:
+  - Low
+  - Medium
+  - High
+  m_usePlatformDefault: 1
+  m_applyExpensiveChanges: 1

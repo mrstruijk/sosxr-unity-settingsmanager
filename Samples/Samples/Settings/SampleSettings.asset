@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91a765e01970f4a5893f3fd2b7193732, type: 3}
+  m_Name: SampleSettings
+  m_EditorClassIdentifier: SOSXR.SettingsManager::SOSXR.SettingsManager.SettingsCollection
+  m_settings:
+  - {fileID: 11400000, guid: d6decf5e506934ba38541551dcb6882f, type: 2}
+  - {fileID: 11400000, guid: 4de64c204aae640c7a6495a8659c931a, type: 2}
+  - {fileID: 11400000, guid: d56eb8f404974468f91bf4be28e2efdc, type: 2}
+  - {fileID: 11400000, guid: 2c4d2a9adb4c9455883d290666b5bd5c, type: 2}
+  - {fileID: 11400000, guid: 6de667caf381d4cb8859f40c65812a33, type: 2}
+  - {fileID: 11400000, guid: 9fd93269aeda24ecc84751e6c542f4bd, type: 2}
+  - {fileID: 11400000, guid: e53a2ecce61844c36a694e767aa66125, type: 2}
+  - {fileID: 11400000, guid: b5c254f59d6944acca4a935315844615, type: 2}
+  - {fileID: 11400000, guid: 76e966c5b234e49c0883945581a1ab7c, type: 2}
+  - {fileID: 11400000, guid: bd6aa52c37652407e9f2914ceda5dd6d, type: 2}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b0cc166ed85d4f63aca39ff3a63d284, type: 3}
+  m_Name: ComfortVignette
+  m_EditorClassIdentifier: SOSXR.SettingsManager::SOSXR.SettingsManager.BoolSetting
+  m_key: comfortVignette
+  m_displayName: Comfort vignette
+  m_description: 
+  m_defaultValue: 1

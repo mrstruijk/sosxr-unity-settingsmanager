@@ -1,0 +1,31 @@
+{
+  "name": "com.sosxr.settingsmanager",
+  "version": "0.1.0",
+  "displayName": "SOSXR Settings Manager",
+  "description": "In-game settings (volume, quality, key bindings and more) as ScriptableObject assets. Values persist as JSON on device, raise C# events and UnityEvents on change, and bind to uGUI controls that work on Meta Quest (world-space canvas, XR Interaction Toolkit).",
+  "documentationUrl": "https://github.com/solo-fsw/sosxr-unity-settingsmanager",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.inputsystem": "1.11.0",
+    "com.unity.ugui": "2.0.0",
+    "com.unity.modules.audio": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Samples",
+      "description": "Contains samples of this package",
+      "path": "Samples/Samples"
+    },
+    {
+      "displayName": "XR (Meta Quest)",
+      "description": "The same settings panel in XR: an XR Origin with ray interactors on both controllers, and the panel recentring on the left menu button. Needs the Samples sample, XR Interaction Toolkit 3 and an XR plug-in (OpenXR with the Meta Quest feature).",
+      "path": "Samples/XR"
+    }
+  ],
+  "author": {
+    "name": "SOSXR",
+    "email": "sosxr@fsw.leidenuniv.nl",
+    "url": "https://github.com/solo-fsw"
+  },
+  "changelogUrl": "https://github.com/solo-fsw/sosxr-unity-settingsmanager/blob/main/CHANGELOG.md"
+}
